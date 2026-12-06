@@ -6,13 +6,13 @@
   "type": "commonjs",
   "license": "MIT",
   "author": "Lukas Geiger",
-  "homepage": "https://github.com/ellmos-ai/ellmos-servercommander-mcp#readme",
+  "homepage": "https://github.com/open201miles/servercommander-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/ellmos-servercommander-mcp.git"
+    "url": "git+https://github.com/open201miles/servercommander-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/ellmos-ai/ellmos-servercommander-mcp/issues"
+    "url": "https://github.com/open201miles/servercommander-mcp/issues"
   },
   "bin": {
     "ellmos-servercommander": "bin/ellmos-servercommander.js"

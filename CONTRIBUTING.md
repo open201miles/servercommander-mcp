@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **ellmos-servercommander-mcp** (`ellmos-ai/ellmos-servercommander-mcp`), the authoritative Model Context Protocol (MCP) server for local-first, dry-run-first server operations, diagnostics, deployment staging, log analysis, and resilient health checks.
+Thank you for your interest in contributing to **ellmos-servercommander-mcp** (`open201miles/servercommander-mcp`), the authoritative Model Context Protocol (MCP) server for local-first, dry-run-first server operations, diagnostics, deployment staging, log analysis, and resilient health checks.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -30,7 +30,7 @@ In accordance with our cross-system architecture (Plan D), the local git reposit
 
 ```bash
 # Clone the canonical repository
-git clone https://github.com/ellmos-ai/ellmos-servercommander-mcp.git C:\_Local_DEV\repos\ellmos-servercommander-mcp
+git clone https://github.com/open201miles/servercommander-mcp.git C:\_Local_DEV\repos\ellmos-servercommander-mcp
 cd C:\_Local_DEV\repos\ellmos-servercommander-mcp
 
 # Run automated test suite
@@ -65,7 +65,7 @@ This software is provided free of charge as open-source software under the MIT L
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-servercommander-mcp** (`ellmos-ai/ellmos-servercommander-mcp`), dem maßgeblichen Model Context Protocol (MCP) Server für lokale Server-Operationen, Diagnosen, Deployment-Staging im Dry-Run-Modus, Log-Analyse und robuste HTTP-Health-Checks.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-servercommander-mcp** (`open201miles/servercommander-mcp`), dem maßgeblichen Model Context Protocol (MCP) Server für lokale Server-Operationen, Diagnosen, Deployment-Staging im Dry-Run-Modus, Log-Analyse und robuste HTTP-Health-Checks.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 
@@ -88,7 +88,7 @@ Gemäß unserer systemweiten Architektur (Plan D) bildet das lokale Repository u
 
 ```bash
 # Kanonischen Klon verwenden
-git clone https://github.com/ellmos-ai/ellmos-servercommander-mcp.git C:\_Local_DEV\repos\ellmos-servercommander-mcp
+git clone https://github.com/open201miles/servercommander-mcp.git C:\_Local_DEV\repos\ellmos-servercommander-mcp
 cd C:\_Local_DEV\repos\ellmos-servercommander-mcp
 
 # Testsuite ausführen

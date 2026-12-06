@@ -2,7 +2,7 @@
 THIRD-PARTY SOFTWARE LICENSES & LEVEL 1 SBOM AUDIT TRAIL
 ================================================================================
 
-Project:               ellmos-ai/ellmos-servercommander-mcp
+Project:               open201miles/servercommander-mcp
 Version:               0.1.0-alpha.21 (0.1.0a21, frozen per T-20260920-167562623)
 Stand:                 2026-10-02
 Repository License:    MIT License (see LICENSE)

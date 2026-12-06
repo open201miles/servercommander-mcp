@@ -1,9 +1,9 @@
 # ==============================================================================
 # ellmos-servercommander-mcp — Local Marketing, Discoverability & Governance Log
 # ==============================================================================
-# Repository: ellmos-ai/ellmos-servercommander-mcp
+# Repository: open201miles/servercommander-mcp
 # Canonical Path: C:\_Local_DEV\repos\ellmos-servercommander-mcp
-# Remote: https://github.com/ellmos-ai/ellmos-servercommander-mcp.git
+# Remote: https://github.com/open201miles/servercommander-mcp.git
 # Ecosystem: ellmos-ai (AI Infrastructure & MCP Control Plane)
 # Umbrella: open-bricks (AI-Native Desktop & Developer Tools)
 # Current Version: 0.1.0-alpha.21
@@ -98,14 +98,14 @@ German:
 - INV-SLA-10:   48-Hour Response & 5-Day Triage SLA (Direct security response via security@ellmos.ai and security@open-bricks.org)
 
 [SIBLING ECOSYSTEM SYNERGIES]
-- ellmos-ai/ellmos-filecommander-mcp: Filesystem operations, process management, OCR, archives, and exports.
-- ellmos-ai/ellmos-codecommander-mcp: Code analysis, AST inspection, JSON repair, imports, and diffs.
-- ellmos-ai/ellmos-clatcher-mcp: File repair, encoding correction, format conversion, and batch deduplication.
-- ellmos-ai/n8n-manager-mcp: n8n workflow management, deployment, and node exploration.
-- ellmos-ai/ellmos-controlcenter-mcp: MCP stack discovery, profile management, and control-plane checks.
-- ellmos-ai/ellmos-homebase-mcp: Local-first LLM memory, knowledge base, state, and swarm orchestration.
-- ellmos-ai/sqlite-transit-sync: Encrypted SQLite database transit, synchronization, and read-replica engine.
-- ellmos-ai/workflowhooker: Git-hook-driven workflow automation and execution safety boundaries.
+- open201miles/filecommander-mcp: Filesystem operations, process management, OCR, archives, and exports.
+- open201miles/codecommander-mcp: Code analysis, AST inspection, JSON repair, imports, and diffs.
+- open201miles/clatcher-mcp: File repair, encoding correction, format conversion, and batch deduplication.
+- open201miles/n8n-manager-mcp: n8n workflow management, deployment, and node exploration.
+- open201miles/controlcenter-mcp: MCP stack discovery, profile management, and control-plane checks.
+- open201miles/homebase-mcp: Local-first LLM memory, knowledge base, state, and swarm orchestration.
+- open201miles/sqlite-transit-sync: Encrypted SQLite database transit, synchronization, and read-replica engine.
+- open201miles/workflowhooker: Git-hook-driven workflow automation and execution safety boundaries.
 - open-bricks/safe-start-for-codex: Pre-flight environment validation and safety checks.
 - open-bricks/automation-master: Multi-agent coordination engine.
 
