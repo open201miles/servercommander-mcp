@@ -1,6 +1,6 @@
 # Third-Party Licenses / Drittanbieter-Lizenzen (Level 1 SBOM)
 
-> **Project:** `ellmos-ai/ellmos-servercommander-mcp`<br>
+> **Project:** `open201miles/servercommander-mcp`<br>
 > Stand: 2026-10-02<br>
 > **Plain-Text Companion:** [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)<br>
 > **Contributing Guide:** [CONTRIBUTING.md](CONTRIBUTING.md)<br>

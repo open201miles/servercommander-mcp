@@ -329,7 +329,7 @@ ellmos-servercommander
 ### Option 2: Installation aus dem Quellcode
 
 ```powershell
-git clone https://github.com/ellmos-ai/ellmos-servercommander-mcp.git
+git clone https://github.com/open201miles/servercommander-mcp.git
 cd ellmos-servercommander-mcp
 $env:PYTHONIOENCODING = "utf-8"
 python -m pip install -e ".[dev]"
@@ -343,7 +343,7 @@ Vermeiden Sie `.venv`-Ordner innerhalb cloud-synchronisierter Verzeichnisse, fal
 Kopiere diesen Prompt in deinen Coding-Agenten (Claude Code, Codex, Gemini CLI, Cursor), um `ellmos-servercommander-mcp` lokal installieren und prüfen zu lassen:
 
 ```text
-Lies https://github.com/ellmos-ai/ellmos-servercommander-mcp (README_de.md und llms.txt)
+Lies https://github.com/open201miles/servercommander-mcp (README_de.md und llms.txt)
 und installiere ellmos-servercommander-mcp auf meinem System.
 1. Prüfe zuerst die Voraussetzungen (Node.js >= 18, Python >= 3.10, mcp >= 1.0.0) und erkläre kurz, was installiert wird.
 2. Klone das Repo bzw. führe die empfohlene Installation (`python -m pip install -e .`) in einer isolierten Umgebung (.venv) aus, ohne fremde Projekte oder bestehende MCP-Client-Konfigurationen ungefragt zu überschreiben.
@@ -477,27 +477,27 @@ Dieser MCP-Server ist ein integraler Bestandteil des **[ellmos-ai](https://githu
 
 | Server | Tools | Hauptfokus | npm-Paket |
 |---|---|---|---|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 46 | Dateisystem, Prozessaufsicht, Sessions, Cloud-Lock-Behandlung | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | Codeanalyse, AST-Inspektion, JSON-Reparatur, Importe, Diffs, Regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | Dateireparatur, Encoding-Korrektur, Formatkonvertierung, Batch-Tools | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 18 | n8n-Workflow-Verwaltung, Deployment, Node-Exploration | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 20 | MCP-Stack-Erkennung, Profilverwaltung, Control-Plane-Routing | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | Lokales LLM-Gedächtnis, Wissensbasis, Schwarm-Orchestrierung | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) |
-| **[ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp)** | **8** | **Serveroperationen: Health-Checks, Log-Analyse, Dry-Run-Manifeste** | **[`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)** |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 3 | Headless Blender 3D-Asset-QA und automatisierter FBX-Reimport | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 10 | Modellagnostische Computer-Nutzung: Screen-Capture & Schutz-Gates | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | Dateisystem, Prozessaufsicht, Sessions, Cloud-Lock-Behandlung | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | Codeanalyse, AST-Inspektion, JSON-Reparatur, Importe, Diffs, Regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Dateireparatur, Encoding-Korrektur, Formatkonvertierung, Batch-Tools | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 18 | n8n-Workflow-Verwaltung, Deployment, Node-Exploration | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | MCP-Stack-Erkennung, Profilverwaltung, Control-Plane-Routing | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | Lokales LLM-Gedächtnis, Wissensbasis, Schwarm-Orchestrierung | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) |
+| **[ServerCommander](https://github.com/open201miles/servercommander-mcp)** | **8** | **Serveroperationen: Health-Checks, Log-Analyse, Dry-Run-Manifeste** | **[`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)** |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | Headless Blender 3D-Asset-QA und automatisierter FBX-Reimport | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | Modellagnostische Computer-Nutzung: Screen-Capture & Schutz-Gates | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) |
 
 ### KI-Infrastruktur & Entwickler-Werkzeuge
 
 | Projekt | Beschreibung |
 |---|---|
 | [BACH](https://github.com/ellmos-ai/bach) | Lokales textbasiertes Betriebssystem für KI-Agenten — 113+ Handler, 550+ Tools, SQLite-Memory |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Modellagnostischer Computer-Use-Kern hinter Open Compute MCP |
-| [clutch](https://github.com/ellmos-ai/clutch) | Providerneutrales LLM-Gateway mit Auto-Routing und Budget-Tracking |
+| [open-compute](https://github.com/open201miles/open-compute) | Modellagnostischer Computer-Use-Kern hinter Open Compute MCP |
+| [clutch](https://github.com/open201miles/clutch) | Providerneutrales LLM-Gateway mit Auto-Routing und Budget-Tracking |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | Leichtgewichtige Agenten-Erinnerungen, Konnektoren und Automationsinfrastruktur |
-| [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | Verschlüsselte SQLite-Transitsynchronisation & additive Read-Replica-Engine |
-| [workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Git-Hook-getriebene Workflow-Automation und Sicherheitsgrenzen |
-| [system-explorer](https://github.com/ellmos-ai/system-explorer) | Local-First Systemkomposition, Modul-Introspektion und Flottenverifikation |
+| [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | Verschlüsselte SQLite-Transitsynchronisation & additive Read-Replica-Engine |
+| [workflowhooker](https://github.com/open201miles/workflowhooker) | Git-Hook-getriebene Workflow-Automation und Sicherheitsgrenzen |
+| [system-explorer](https://github.com/open201miles/system-explorer) | Local-First Systemkomposition, Modul-Introspektion und Flottenverifikation |
 | [companion-for-agy](https://github.com/ellmos-ai/companion-for-agy) | Antigravity-Entwicklerbegleiter & Telemetriebrücke |
 
 ### Desktop-Software-Suite
@@ -527,7 +527,7 @@ ellmos ServerCommander MCP baut ausnahmslos auf permissiven Open-Source-Grundlag
 
 Details zu Schwachstellenmeldungen, Reaktions-SLAs und Local-First-Sicherheitsinvarianten finden sich in der zweisprachigen [SECURITY.md](SECURITY.md).
 
-- **Sicherheitsmeldungen**: [GitHub Security Advisories](https://github.com/ellmos-ai/ellmos-servercommander-mcp/security/advisories) oder per E-Mail an `security@ellmos.ai` / `security@open-bricks.org`.
+- **Sicherheitsmeldungen**: [GitHub Security Advisories](https://github.com/open201miles/servercommander-mcp/security/advisories) oder per E-Mail an `security@ellmos.ai` / `security@open-bricks.org`.
 - **Reaktions-SLA**: Erstbewertung innerhalb von **48 Stunden**; Status-Updates innerhalb von 5 Werktagen.
 
 ---

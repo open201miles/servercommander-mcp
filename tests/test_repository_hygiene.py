@@ -307,7 +307,7 @@ def test_security_policy_bilingual_sla_and_contacts():
     assert "30 calendar days" in content, "30-day remediation SLA must be in English SECURITY.md"
     assert "30 Kalendertagen" in content, "30-Tage-Remediation-Zusage must be in German SECURITY.md"
     assert "INV-SLA-10" in content, "INV-SLA-10 must be referenced in SECURITY.md"
-    assert "github.com/ellmos-ai/ellmos-servercommander-mcp/security/advisories" in content
+    assert "github.com/open201miles/servercommander-mcp/security/advisories" in content
 
 
 def test_third_party_licenses_inventory_and_pep639():
@@ -862,7 +862,7 @@ def test_canonical_github_labels_configuration():
 def test_pyproject_contributing_url_registered():
     pyproject_text = (REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8")
     assert (
-        'Contributing = "https://github.com/ellmos-ai/ellmos-servercommander-mcp/blob/main/CONTRIBUTING.md"'
+        'Contributing = "https://github.com/open201miles/servercommander-mcp/blob/main/CONTRIBUTING.md"'
         in pyproject_text
     )
 

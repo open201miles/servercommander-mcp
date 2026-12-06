@@ -36,7 +36,7 @@
 
 We take the security of our tools seriously. If you discover a security issue or unexpected network behavior within `ellmos-servercommander-mcp`, please report it through one of the following channels:
 
-- **GitHub Security Advisories (Preferred)**: [Open a Private Advisory](https://github.com/ellmos-ai/ellmos-servercommander-mcp/security/advisories)
+- **GitHub Security Advisories (Preferred)**: [Open a Private Advisory](https://github.com/open201miles/servercommander-mcp/security/advisories)
 - **Email Security Contacts**:
   - `security@ellmos.ai`
   - `security@open-bricks.org`
@@ -61,4 +61,4 @@ We take the security of our tools seriously. If you discover a security issue or
 
 ### Sicherheitskontakt & Reaktions-SLA (INV-SLA-10)
 
-Sicherheitsrelevante Befunde können vertraulich über [GitHub Security Advisories](https://github.com/ellmos-ai/ellmos-servercommander-mcp/security/advisories) oder per E-Mail an `security@ellmos.ai` / `security@open-bricks.org` gemeldet werden. Wir bestätigen den Eingang von Meldungen innerhalb von **48 Stunden**, liefern innerhalb von **5 Werktagen** eine vorläufige Triage-Einschätzung und verpflichten uns, innerhalb von **30 Kalendertagen** eine Behebung oder Schutzmaßnahme für bestätigte Sicherheitslücken bereitzustellen (`INV-SLA-10`), bevor eine Veröffentlichung erfolgt.
+Sicherheitsrelevante Befunde können vertraulich über [GitHub Security Advisories](https://github.com/open201miles/servercommander-mcp/security/advisories) oder per E-Mail an `security@ellmos.ai` / `security@open-bricks.org` gemeldet werden. Wir bestätigen den Eingang von Meldungen innerhalb von **48 Stunden**, liefern innerhalb von **5 Werktagen** eine vorläufige Triage-Einschätzung und verpflichten uns, innerhalb von **30 Kalendertagen** eine Behebung oder Schutzmaßnahme für bestätigte Sicherheitslücken bereitzustellen (`INV-SLA-10`), bevor eine Veröffentlichung erfolgt.

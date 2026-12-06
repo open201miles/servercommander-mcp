@@ -2,7 +2,7 @@
 
 ellmos-servercommander-mcp is an authoritative Model Context Protocol (MCP) server for local-first server operations workflows. It exposes diagnostic and dry-run-first tools for HTTP health checks, Apache/Nginx access-log analysis, deployment manifest planning, deployment profile diagnostics, and mail configuration status.
 
-Canonical repository: https://github.com/ellmos-ai/ellmos-servercommander-mcp
+Canonical repository: https://github.com/open201miles/servercommander-mcp
 Package: https://www.npmjs.com/package/ellmos-servercommander-mcp
 MCP registry name: io.github.ellmos-ai/ellmos-servercommander-mcp
 License: MIT
@@ -97,7 +97,7 @@ This is not the GitHub MCP server, not a generic arbitrary shell-command MCP ser
 ## Installation & Quickstart for LLMs
 
 - Prerequisites: Node.js >= 18, Python >= 3.10, `mcp >= 1.0.0`
-- Install command: `git clone https://github.com/ellmos-ai/ellmos-servercommander-mcp.git && cd ellmos-servercommander-mcp && python -m venv .venv && .venv/bin/pip install -e .` (or via npm wrapper: `npm install -g ellmos-servercommander-mcp@alpha`)
+- Install command: `git clone https://github.com/open201miles/servercommander-mcp.git && cd ellmos-servercommander-mcp && python -m venv .venv && .venv/bin/pip install -e .` (or via npm wrapper: `npm install -g ellmos-servercommander-mcp@alpha`)
 - Verification command: `python -c "import servercommander; print(servercommander.__file__)"`
 - Minimal example: Configure MCP client with `{"mcpServers": {"servercommander": {"command": "npx", "args": ["-y", "ellmos-servercommander-mcp@alpha"]}}}` and invoke `sc_health_check`.
 
