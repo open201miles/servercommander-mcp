@@ -37,7 +37,7 @@ Navigation: 18-point standardized quick navigation with 100% bilingual parity ac
 - INV-SEC-07: Safe Process & Working Directory Isolation (PYTHONSAFEPATH=1; hardened launcher against rogue working directory packages)
 - INV-I18N-08: Native Multi-Language i18n Engine (6 locales: en, de, es, zh, ja, ru with automated English fallback)
 - INV-SYNC-09: Cloud-Sync & Multi-Agent Lock Hardening (.gitignore hardened against sync conflicts and multi-agent locks)
-- INV-SLA-10: 48-Hour Response & 5-Day Triage SLA (Direct security response via security@ellmos.ai and security@open-bricks.org)
+- INV-SLA-10: 48-Hour Response & 5-Day Triage targets, best effort (GitHub Private Vulnerability Reporting or the detail-free fallback in SECURITY.md; no monitored security mailbox)
 
 ## Search Phrases
 
