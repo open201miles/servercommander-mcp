@@ -22,7 +22,7 @@ All contributions must strictly adhere to our core architectural invariants:
 7. **Safe Process & Working Directory Isolation (`INV-SEC-07`)**: Safe subprocess isolation enforced by `PYTHONSAFEPATH=1`. Hardened against rogue Python packages or DLLs in caller working directories.
 8. **Native Multi-Language i18n Engine (`INV-I18N-08`)**: Full 6-language internationalization support (English, German, Spanish, Chinese, Japanese, Russian) across all tool declarations, schema descriptions, and diagnostic outputs with automated English fallback.
 9. **Cloud-Sync Conflict & Multi-Agent Lock Defense (`INV-SYNC-09`)**: Hardened `.gitignore` and `.npmignore` preventing sync conflicts (`*-conflict-*`, `*.sync-conflict-*`), multi-host collision tokens, and multi-agent locks (`LOCK*`, `LOCK.user.*`, `LOCK.until.*`, `LOCK.condition.*`).
-10. **Bilingual Security SLA (`INV-SLA-10`)**: Binding 48-hour initial response SLA, 5-business-day triage assessment, and 30-day remediation commitment for all reported vulnerabilities via `security@ellmos.ai` and `security@open-bricks.org`.
+10. **Bilingual Security response targets (`INV-SLA-10`)**: Best-effort 48-hour initial response, 5-business-day triage assessment, and 30-day remediation targets for reported vulnerabilities via GitHub Private Vulnerability Reporting or the detail-free fallback in [SECURITY.md](SECURITY.md); there is no monitored security mailbox.
 
 ### 2. Plan D Local Development Workflow
 
@@ -80,7 +80,7 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 7. **Sichere Prozess- und Arbeitsverzeichnis-Isolation (`INV-SEC-07`)**: Sichere Subprozess-Isolation über `PYTHONSAFEPATH=1`. Schutz vor bösartigen Python-Paketen oder DLLs im Aufrufer-Arbeitsverzeichnis.
 8. **Native 6-Sprachen i18n-Engine (`INV-I18N-08`)**: Vollständige Lokalisierung in 6 Sprachen (Englisch, Deutsch, Spanisch, Chinesisch, Japanisch, Russisch) für alle Tools, Parameterschemata und Diagnosen mit automatischem englischen Fallback.
 9. **Cloud-Sync Konflikt- & Lock-Schutz (`INV-SYNC-09`)**: Gehärtete `.gitignore` und `.npmignore` gegen Synchronisationskonflikte (`*-conflict-*`, `*.sync-conflict-*`), Multi-Host-Konfliktdateien und Multi-Agenten-Locks (`LOCK*`, `LOCK.user.*`, `LOCK.until.*`, `LOCK.condition.*`).
-10. **Zweisprachige Sicherheits-SLA (`INV-SLA-10`)**: Verbindliche 48-Stunden-Erstantwortgarantie, 5-Werktage-Triage-Zusage und 30-Tage-Behebungszusage für Sicherheitsmeldungen über `security@ellmos.ai` und `security@open-bricks.org`.
+10. **Zweisprachige Sicherheits-Reaktionsziele (`INV-SLA-10`)**: Best-Effort-Ziele für 48-Stunden-Erstantwort, 5-Werktage-Triage und 30-Tage-Behebung von Sicherheitsmeldungen über GitHub Private Vulnerability Reporting oder den detailfreien Ausweichweg in [SECURITY.md](SECURITY.md); es gibt kein überwachtes Sicherheitspostfach.
 
 ### 2. Plan D Lokaler Entwicklungsworkflow
 

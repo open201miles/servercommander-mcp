@@ -301,13 +301,25 @@ def test_security_policy_bilingual_sla_and_contacts():
     assert "Security Policy / Sicherheitsrichtlinie" in content
     assert "Execution Safety and Local-First Guarantees" in content
     assert "Ausführungssicherheit und Local-First Garantien" in content
-    assert "security@ellmos.ai" in content
-    assert "security@open-bricks.org" in content
     assert "48 hours" in content or "48 Stunden" in content
     assert "30 calendar days" in content, "30-day remediation SLA must be in English SECURITY.md"
     assert "30 Kalendertagen" in content, "30-Tage-Remediation-Zusage must be in German SECURITY.md"
     assert "INV-SLA-10" in content, "INV-SLA-10 must be referenced in SECURITY.md"
     assert "github.com/open201miles/servercommander-mcp/security/advisories" in content
+
+
+def test_security_contact_fallback_without_dead_mailboxes():
+    """PVR is disabled for this repository: a detail-free issue fallback replaces the dead mailboxes."""
+    dead = ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com")
+    for rel in ("SECURITY.md", "CONTRIBUTING.md", "README.md", "README_de.md", "llms.txt",
+                "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"):
+        text = (REPO_ROOT / rel).read_text(encoding="utf-8")
+        for domain in dead:
+            assert domain not in text, f"Undeliverable {domain} contact in {rel}"
+    security = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
+    assert security.count("issues/new?title=Security%20contact%20request") == 2
+    assert "best-effort maintainer targets" in security
+    assert "Best-Effort-Ziele" in security
 
 
 def test_third_party_licenses_inventory_and_pep639():
@@ -811,8 +823,7 @@ def test_contributing_guide_present_and_bilingual():
     assert r"C:\_Local_DEV\repos\ellmos-servercommander-mcp" in content
     assert "T-20260920-167562623" in content
     assert "§ 521 BGB" in content
-    assert "security@ellmos.ai" in content
-    assert "security@open-bricks.org" in content
+    assert "security/advisories/new" in content or "SECURITY.md" in content
 
 
 def test_ci_lifecycle_auto_assign_and_label_sync_workflows():
