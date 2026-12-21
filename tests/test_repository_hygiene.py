@@ -309,7 +309,7 @@ def test_security_policy_bilingual_sla_and_contacts():
 
 
 def test_security_contact_fallback_without_dead_mailboxes():
-    """PVR is disabled for this repository: a detail-free issue fallback replaces the dead mailboxes."""
+    """A detail-free issue fallback replaces the dead mailboxes."""
     dead = ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com")
     for rel in ("SECURITY.md", "CONTRIBUTING.md", "README.md", "README_de.md", "llms.txt",
                 "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"):
@@ -352,7 +352,7 @@ def test_pyproject_pep621_classifiers_and_urls():
     pyproject_text = (REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8")
 
     assert "classifiers = [" in pyproject_text
-    assert "Development Status :: 4 - Beta" in pyproject_text
+    assert "Development Status :: 3 - Alpha" in pyproject_text
     assert "Operating System :: OS Independent" in pyproject_text
     assert "Topic :: System :: Systems Administration" in pyproject_text
 
@@ -820,8 +820,8 @@ def test_contributing_guide_present_and_bilingual():
         assert inv in content, f"Invariant '{inv}' missing in CONTRIBUTING.md"
 
     assert "RunAsInvoker" in content
-    assert r"C:\_Local_DEV\repos\ellmos-servercommander-mcp" in content
-    assert "T-20260920-167562623" in content
+    assert "_Local_DEV" not in content, "no maintainer-local paths in the public guide"
+    assert not re.search(r"T-\d{8}-\d+", content), "no internal ticket ids in the public guide"
     assert "§ 521 BGB" in content
     assert "security/advisories/new" in content or "SECURITY.md" in content
 
