@@ -307,7 +307,7 @@ Die nachfolgende 10-Dimensionen-Matrix vergleicht ServerCommander mit gängigen 
 ## 8. Status & Protokoll-Unterstützung
 
 - **Transport**: Standard-Ein-/Ausgabe (`stdio`) über das Python-MCP-SDK und Node.js-Prozess-Wrapper.
-- **Paketstatus**: Öffentliches Alpha-Paket unter der `ellmos-ai`-Organisation.
+- **Paketstatus**: Öffentliches Alpha-Paket; das Repository liegt in der Organisation `open201miles`.
 - **Aktiver Kern**: MCP-Tool-Listing, Tool-Dispatch, TOML-Konfigurationslader, HTTP-Health-Checks, erweiterte Access-Log-Analyse mit optional gespeicherten JSON-Reports und optionale lokale Deployment-Dry-run-Historie.
 - **Sichere Alpha-Handler**: `sc_deploy` erstellt lokale SHA-256-Manifeste, Konfigurationsdiagnosen und opt-in SQLite-History-Einträge im Dry-Run-Modus; `sc_mail_*` meldet protokollspezifische IMAP-/SMTP-Bereitschaft ohne Standard-Verbindungsaufbau.
 - **i18n-Lokalisierung**: Lokalisierte MCP-Tool-Beschreibungen, Input-Schema-Feldbeschreibungen und Unknown-Tool-Fehler für `en`, `de`, `es`, `zh`, `ja`, `ru` mit automatischem Englisch-Fallback.
@@ -477,15 +477,15 @@ Dieser MCP-Server ist ein integraler Bestandteil des **[ellmos-ai](https://githu
 
 | Server | Tools | Hauptfokus | npm-Paket |
 |---|---|---|---|
-| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | Dateisystem, Prozessaufsicht, Sessions, Cloud-Lock-Behandlung | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | Codeanalyse, AST-Inspektion, JSON-Reparatur, Importe, Diffs, Regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | Dateisystem, Prozessaufsicht, Sessions, Cloud-Lock-Behandlung | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 23 | Codeanalyse, AST-Inspektion, JSON-Reparatur, Importe, Diffs, Regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Dateireparatur, Encoding-Korrektur, Formatkonvertierung, Batch-Tools | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 18 | n8n-Workflow-Verwaltung, Deployment, Node-Exploration | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | MCP-Stack-Erkennung, Profilverwaltung, Control-Plane-Routing | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | Lokales LLM-Gedächtnis, Wissensbasis, Schwarm-Orchestrierung | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | n8n-Workflow-Verwaltung, Deployment, Node-Exploration | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | MCP-Stack-Erkennung, Profilverwaltung, Control-Plane-Routing | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | Lokales LLM-Gedächtnis, Wissensbasis, Schwarm-Orchestrierung | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) |
 | **[ServerCommander](https://github.com/open201miles/servercommander-mcp)** | **8** | **Serveroperationen: Health-Checks, Log-Analyse, Dry-Run-Manifeste** | **[`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)** |
-| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | Headless Blender 3D-Asset-QA und automatisierter FBX-Reimport | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) |
-| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | Modellagnostische Computer-Nutzung: Screen-Capture & Schutz-Gates | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | Headless Blender 3D-Asset-QA und automatisierter FBX-Reimport | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | — | Modellagnostische Computer-Nutzung: Screen-Capture & Schutz-Gates | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) |
 
 ### KI-Infrastruktur & Entwickler-Werkzeuge
 
@@ -498,14 +498,14 @@ Dieser MCP-Server ist ein integraler Bestandteil des **[ellmos-ai](https://githu
 | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | Verschlüsselte SQLite-Transitsynchronisation & additive Read-Replica-Engine |
 | [workflowhooker](https://github.com/open201miles/workflowhooker) | Git-Hook-getriebene Workflow-Automation und Sicherheitsgrenzen |
 | [system-explorer](https://github.com/open201miles/system-explorer) | Local-First Systemkomposition, Modul-Introspektion und Flottenverifikation |
-| [companion-for-agy](https://github.com/ellmos-ai/companion-for-agy) | Antigravity-Entwicklerbegleiter & Telemetriebrücke |
+| [companion-for-agy](https://github.com/13upto200/companion-for-agy) | Antigravity-Entwicklerbegleiter & Telemetriebrücke |
 
 ### Desktop-Software-Suite
 
 Unsere Partnerorganisation **[open-bricks](https://github.com/open-bricks)** stellt Desktop-Produktivitätsanwendungen für das KI-Zeitalter bereit:
-- Dateiverwaltung: [ProFiler](https://github.com/file-bricks/ProFiler), [ExplorerPro](https://github.com/file-bricks/ExplorerPro), [CloudLockFixer](https://github.com/file-bricks/CloudLockFixer)
-- Dokumentenverarbeitung: [DokuZen](https://github.com/doc-bricks/DokuZen), [PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr), [FormularErstellen](https://github.com/doc-bricks/FormularErstellen)
-- Entwickler-Tools: [DevCenter](https://github.com/dev-bricks/DevCenter), [CodeBox](https://github.com/dev-bricks/CodeBox), [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop)
+- Dateiverwaltung: [ProFiler](https://github.com/13upto200/ProFiler), [ExplorerPro](https://github.com/13upto200/ExplorerPro), [CloudLockFixer](https://github.com/13upto200/CloudLockFixer)
+- Dokumentenverarbeitung: [DokuZen](https://github.com/13upto200/DokuZen), [PDFtoPDFocr](https://github.com/13upto200/PDFtoPDFocr)
+- Entwickler-Tools: [DevCenter](https://github.com/13upto200/DevCenter), [CodeBox](https://github.com/13upto200/CodeBox), [automizer-for-claude-desktop](https://github.com/13upto200/automizer-for-claude-desktop)
 
 ---
 
@@ -527,7 +527,7 @@ ellmos ServerCommander MCP baut ausnahmslos auf permissiven Open-Source-Grundlag
 
 Details zu Schwachstellenmeldungen, Reaktions-SLAs und Local-First-Sicherheitsinvarianten finden sich in der zweisprachigen [SECURITY.md](SECURITY.md).
 
-- **Sicherheitsmeldungen**: [GitHub Security Advisories](https://github.com/open201miles/servercommander-mcp/security/advisories/new); solange private Meldungen nicht aktiviert sind, gilt die detailfreie Kontaktanfrage aus [SECURITY.md](SECURITY.md). Es gibt kein überwachtes Sicherheitspostfach.
+- **Sicherheitsmeldungen**: [GitHub Security Advisories](https://github.com/open201miles/servercommander-mcp/security/advisories/new); falls dir dieses Formular nicht angeboten wird, gilt die detailfreie Kontaktanfrage aus [SECURITY.md](SECURITY.md). Es gibt kein überwachtes Sicherheitspostfach.
 - **Reaktionsziele**: Erstbewertung innerhalb von **48 Stunden**; Status-Updates innerhalb von 5 Werktagen (Best Effort, keine vertragliche Zusage).
 
 ---
