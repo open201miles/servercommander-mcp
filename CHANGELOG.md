@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### After-care: public facts and links (2026-12-21)
+- `SECURITY.md`/README: private vulnerability reporting is enabled on the repository; the issue request stays as a fallback only.
+- Sibling tool counts and moved repository links updated; one link to a now-private repository removed.
+- Package classifier corrected to Alpha; maintainer-local paths and ticket ids removed from the contributor guide (contract tests inverted); LF pinned via `.gitattributes`.
+
 ### Security Contact Fallback (2026-12-14)
 - **Undeliverable contact addresses removed:** `SECURITY.md`, `CONTRIBUTING.md`, `README.md`, `README_de.md`, `llms.txt` and `THIRD_PARTY_LICENSES.md`/`.txt` no longer name the retired security and maintainer mailboxes. Private vulnerability reporting is not enabled for this repository, so `SECURITY.md` (EN/DE) adds a detail-free "Security contact request" issue as fallback. There is no monitored security mailbox.
 - **Best-effort response targets:** The 48-hour / 5-business-day / 30-day times (`INV-SLA-10`) are described as best-effort maintainer targets, not a contractual SLA. Badges are unchanged. Contract test `test_security_contact_fallback_without_dead_mailboxes`; older changelog entries stay historical.

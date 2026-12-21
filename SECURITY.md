@@ -37,7 +37,7 @@
 We take the security of our tools seriously. If you discover a security issue or unexpected network behavior within `ellmos-servercommander-mcp`, please report it through one of the following channels:
 
 - **GitHub Security Advisories (Preferred)**: [Open a Private Advisory](https://github.com/open201miles/servercommander-mcp/security/advisories/new)
-- **Fallback if the advisory link shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/servercommander-mcp/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+- **Fallback if the advisory link shows no reporting form** (for example if GitHub does not offer it to you): open a [detail-free security contact request](https://github.com/open201miles/servercommander-mcp/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
 - There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
 
 **Response targets**: We aim to acknowledge receipt of vulnerability reports within **48 hours**, to provide an initial triage assessment with target mitigation timelines within **5 business days**, and to deliver a fix or mitigation within **30 calendar days** for confirmed vulnerabilities (`INV-SLA-10`) prior to public disclosure. These are best-effort maintainer targets, not a contractual guarantee.
@@ -60,7 +60,7 @@ We take the security of our tools seriously. If you discover a security issue or
 
 Sicherheitsrelevante Befunde können vertraulich über [GitHub Security Advisories](https://github.com/open201miles/servercommander-mcp/security/advisories/new) gemeldet werden.
 
-- **Ausweichweg, falls der Link kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/servercommander-mcp/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+- **Ausweichweg, falls der Link kein Meldeformular zeigt** (etwa weil GitHub es dir nicht anbietet): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/servercommander-mcp/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
 - Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
 
 Wir streben an, den Eingang von Meldungen innerhalb von **48 Stunden** zu bestätigen, innerhalb von **5 Werktagen** eine vorläufige Triage-Einschätzung zu liefern und innerhalb von **30 Kalendertagen** eine Behebung oder Schutzmaßnahme für bestätigte Sicherheitslücken bereitzustellen (`INV-SLA-10`), bevor eine Veröffentlichung erfolgt. Dies sind Best-Effort-Ziele der Maintainer, keine vertragliche Zusage.

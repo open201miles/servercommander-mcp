@@ -26,12 +26,12 @@ All contributions must strictly adhere to our core architectural invariants:
 
 ### 2. Plan D Local Development Workflow
 
-In accordance with our cross-system architecture (Plan D), the local git repository at `C:\_Local_DEV\repos\ellmos-servercommander-mcp` serves as the authoritative **Source of Truth**. Development, testing, and commits must take place exclusively in the canonical local clone.
+Work in a normal local git clone, outside cloud-synced folders, and run the tests there before opening a pull request.
 
 ```bash
 # Clone the canonical repository
-git clone https://github.com/open201miles/servercommander-mcp.git C:\_Local_DEV\repos\ellmos-servercommander-mcp
-cd C:\_Local_DEV\repos\ellmos-servercommander-mcp
+git clone https://github.com/open201miles/servercommander-mcp.git
+cd servercommander-mcp
 
 # Run automated test suite
 pytest -ra -v
@@ -43,7 +43,7 @@ ruff check .
 python -m compileall -q src tests .
 ```
 
-### 3. Version Freeze Discipline (`T-20260920-167562623`)
+### 3. Version Freeze Discipline
 
 `ellmos-servercommander-mcp` operates under strict version-freeze discipline. Version `0.1.0-alpha.21` (Python `0.1.0a21`) in `pyproject.toml`, `package.json`, and documentation badges must not be incremented without explicit release authorization. All technical hygiene, documentation updates, and workflow additions are documented under `## [Unreleased]` in `CHANGELOG.md`.
 
@@ -84,12 +84,12 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 
 ### 2. Plan D Lokaler Entwicklungsworkflow
 
-Gemäß unserer systemweiten Architektur (Plan D) bildet das lokale Repository unter `C:\_Local_DEV\repos\ellmos-servercommander-mcp` die alleinige maßgebliche **Source of Truth**. Entwicklung, Tests und Commits finden ausschließlich im kanonischen lokalen Klon statt.
+Arbeite in einem normalen lokalen Git-Klon außerhalb cloud-synchronisierter Ordner und führe dort die Tests aus, bevor du einen Pull Request öffnest.
 
 ```bash
 # Kanonischen Klon verwenden
-git clone https://github.com/open201miles/servercommander-mcp.git C:\_Local_DEV\repos\ellmos-servercommander-mcp
-cd C:\_Local_DEV\repos\ellmos-servercommander-mcp
+git clone https://github.com/open201miles/servercommander-mcp.git
+cd servercommander-mcp
 
 # Testsuite ausführen
 pytest -ra -v
@@ -101,7 +101,7 @@ ruff check .
 python -m compileall -q src tests .
 ```
 
-### 3. Version Freeze Disziplin (`T-20260920-167562623`)
+### 3. Version Freeze Disziplin
 
 `ellmos-servercommander-mcp` unterliegt einer strikten Version-Freeze-Disziplin. Die Version `0.1.0-alpha.21` (Python `0.1.0a21`) in `pyproject.toml`, `package.json` und Dokumentations-Badges darf ohne ausdrückliche Freigabe nicht erhöht werden. Alle technischen Hygiene-Arbeiten und Workflow-Erweiterungen werden unter `## [Unreleased]` in `CHANGELOG.md` dokumentiert.
 
