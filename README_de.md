@@ -43,7 +43,7 @@ Englische Standard-README: [README.md](README.md)
 10. [MCP-Client-Konfiguration & Bereitstellungsmodi](#mcp-client-konfiguration)
 11. [Konfiguration & Profilspezifikation](#konfiguration--profile)
 12. [Tools & Handler-Referenz](#tools--handler)
-13. [Suche, Begriffsklärung & Schlüsselwörter](#suche--Begriffsklärung)
+13. [Begriffsklärung](#suche--Begriffsklärung)
 14. [Geschwister-Ökosystem & Matrix](#geschwister-ökosystem)
 15. [Drittanbieter-Lizenzen & Level 1 SBOM](#drittanbieter-lizenzen--transparenz)
 16. [Sicherheitsrichtlinie & Betriebsgrenzen (48h SLA)](#sicherheit--richtlinien)
@@ -428,20 +428,9 @@ Zugangsdaten sollten stets über Umgebungsvariablen wie `$MAIL_PASSWORD` oder `$
 ---
 
 <a id="suche--Begriffsklärung"></a><a id="search-and-disambiguation"></a><a id="sec-13"></a>
-## 13. Suche, Begriffsklärung & Schlüsselwörter
+## 13. Begriffsklärung
 
-ServerCommander ist der Operations-MCP-Server von ellmos für lokale Serveradministration. Relevante Suchbegriffe:
-
-- mcp server verwaltung tools
-- mcp deployment dry run server
-- mcp access log analyse
-- mcp http health check werkzeug
-- local first server management mcp
-- claude code server operationen
-- sichere deployment planung mcp
-- ki assistent server vorabpruefung
-- apache nginx log analyse mcp
-- sqlite deploy historie mcp
+ServerCommander ist der Operations-MCP-Server von ellmos für lokale Serveradministration.
 
 Es ist **nicht** der GitHub-MCP-Server, **kein** generischer Shell-Ausführungs-Server, **kein** Cloud-Hosting-Webpanel und **kein** ungeprüfter SFTP/IMAP-Auto-Executor. Die Alpha-Oberfläche ist strikt diagnostisch, dry-run-first und sicher per Standard.
 

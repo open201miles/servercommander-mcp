@@ -43,7 +43,7 @@ German README: [README_de.md](README_de.md)
 10. [MCP Client Configuration & Deployment Modes](#mcp-client-configuration)
 11. [Configuration & Profiles Specification](#configuration--profiles)
 12. [Tools & Handlers Reference](#tools--handlers)
-13. [Search, Disambiguation & Discovery Keywords](#search-and-disambiguation)
+13. [Disambiguation](#search-and-disambiguation)
 14. [Sibling Ecosystem Matrix](#sibling-ecosystem)
 15. [Third-Party Licenses & Level 1 SBOM](#third-party-licenses--transparency)
 16. [Security Policy & Operational Limits (48h SLA)](#security--governance)
@@ -429,21 +429,9 @@ Secrets should always be referenced through environment variables, for example `
 ---
 
 <a id="search-and-disambiguation"></a><a id="search-disambiguation--discovery-keywords"></a><a id="sec-13"></a>
-## 13. Search, Disambiguation & Discovery Keywords
+## 13. Disambiguation
 
-ServerCommander is the ellmos operations MCP server for local-first server administration workflows. Use this repository when searching for:
-
-- MCP server operations tools
-- MCP deploy dry-run server
-- MCP access log analyzer
-- MCP HTTP health check tool
-- local-first server management MCP
-- Claude Code server operations MCP
-- safe SFTP deployment planning MCP
-- AI assistant server preflight checks
-- Apache Nginx log analysis MCP
-- resilient HTTP health check MCP
-- SQLite deploy history MCP
+ServerCommander is the ellmos operations MCP server for local-first server administration workflows.
 
 It is **not** the GitHub MCP server, **not** a generic arbitrary shell-execution MCP server, **not** a cloud hosting provider control panel, and **not** an unverified production SFTP/IMAP auto-executor. The current alpha surface is intentionally diagnostic, dry-run first, and safe by default.
 
