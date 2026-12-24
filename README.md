@@ -12,20 +12,14 @@ German README: [README_de.md](README_de.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-servercommander-mcp.svg)](https://www.npmjs.com/package/ellmos-servercommander-mcp)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Pytest](https://img.shields.io/badge/pytest-101%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue.svg)](https://www.python.org/)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
 [![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20Windows%20%7C%20macOS-lightgrey.svg)](.github/workflows/ci.yml)
 [![MCP](https://img.shields.io/badge/MCP-stdio-blueviolet.svg)](https://modelcontextprotocol.io/)
 [![Status: alpha](https://img.shields.io/badge/status-alpha-orange.svg)](https://www.npmjs.com/package/ellmos-servercommander-mcp)
-[![Privacy: Local-First](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Dry--Run-success.svg)](SECURITY.md)
 [![RunAsInvoker](https://img.shields.io/badge/Privilege-RunAsInvoker-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Third-Party: Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Audited%20%7C%20Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Contributing: Guide](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
-[![Verified: 2026-10-02](https://img.shields.io/badge/Verified-2026--10--02-brightgreen.svg)](MARKETING-LOG.txt)
 [![Marketing: Log](https://img.shields.io/badge/Marketing--Log-active-blue.svg)](MARKETING-LOG.txt)
-[![Security: Bilingual Policy](https://img.shields.io/badge/security-Bilingual%20Policy%20(48h%20SLA)-blue.svg)](SECURITY.md)
 [![Ecosystem: ellmos--ai](https://img.shields.io/badge/ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/umbrella-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![LLM--Ready: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](llms.txt)
@@ -40,8 +34,8 @@ German README: [README_de.md](README_de.md)
 1. [Executive Summary & Core Identity](#core-identity)
 2. [Visual Architecture & System Topology](#architecture-visualized)
 3. [Operations Lifecycle & Execution Sequence Flow](#end-to-end-operations-lifecycle)
-4. [Target Personas & High-Intent SEO Queries](#marketing--target-personas)
-5. [Comparative Matrix vs. Alternatives](#comparative-matrix--alternatives)
+4. [Target Personas](#marketing--target-personas)
+5. [At a glance](#comparative-matrix--alternatives)
 6. [Key Capabilities & Safety Invariants](#key-capabilities--safety-invariants)
 7. [Start Here & Quick Guidance](#start-here)
 8. [Status & Protocol Support](#status--protocol-support)
@@ -224,7 +218,8 @@ sequenceDiagram
 ---
 
 <a id="marketing--target-personas"></a><a id="target-personas--high-intent-seo-queries"></a><a id="sec-04"></a>
-## 4. Target Personas & High-Intent SEO Queries
+<a id="4-target-personas--high-intent-seo-queries"></a>
+## 4. Target Personas
 
 ServerCommander MCP bridges the critical gap between hazardous raw shell execution and opaque hosting control panels. It equips AI agents with safe, structured diagnostic capabilities for system administration.
 
@@ -237,39 +232,23 @@ ServerCommander MCP bridges the critical gap between hazardous raw shell executi
 | `[PERSONA-03]` | **Security-Conscious System Administrators & SecOps** | Credential leakage, root elevation risks, and suspicious traffic bursts | Unprivileged RunAsInvoker execution, secret isolation & forensic log analysis |
 | `[PERSONA-04]` | **Solo Developers & Full-Stack Maintainers** | Tedious manual health monitoring and repetitive log grepping | Instant HTTP health checks and automated bot/error analysis from IDE |
 
-### High-Intent Search & SEO Queries
-
-- `"mcp server operations tools"`
-- `"mcp deploy dry-run server"`
-- `"mcp access log analyzer"`
-- `"mcp http health check tool"`
-- `"local-first server management mcp"`
-- `"claude code server operations mcp"`
-- `"safe sftp deployment planning mcp"`
-- `"ai assistant server preflight checks"`
-- `"apache nginx log analysis mcp"`
-- `"resilient http health check mcp"`
-- `"sqlite deploy history mcp"`
-
 ---
 
 <a id="comparative-matrix--alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="sec-05"></a>
-## 5. Comparative Matrix vs. Alternatives
+## 5. At a glance
 
-The 10-dimension matrix below contrasts ServerCommander against common server administration approaches, mapped directly to its runtime and governance invariants (`INV-LOCAL-01` through `INV-SLA-10`):
-
-| Dimension | Invariant | ServerCommander MCP | SSH / Raw Bash Scripts | Heavy Web Panels (cPanel) | Cloud SaaS APM (Datadog) | Generic Terminal MCP |
-|:---|:---:|---|---|---|---|---|
-| **1. AI-Native Tool Calling** | `INV-I18N-08` | Direct stdio / JSON-RPC schemas | Requires fragile prompt glue | None / Web browser only | Custom API webhooks | Raw unstructured text |
-| **2. Safe Staging & Dry-Run** | `INV-DRY-02` | Default `dry_run=True` + SHA-256 tree | High risk of destructive typo | Opaque web mutation | Read-only agent metrics | Arbitrary command danger |
-| **3. Local-First & Zero-Egress** | `INV-LOCAL-01` | 100% Local / Zero telemetry | Local / Direct remote | Remote host web portal | Constant outbound telemetry | Local shell execution |
-| **4. Privilege Requirements** | `INV-PRIV-06` | Unprivileged `RunAsInvoker` | Often requires sudo / root | Full root system daemon | Root daemon / system agent | Inherits host shell rights |
-| **5. Forensic Log Analysis** | `INV-LOG-03` | Regex token parsing + bot audit | Manual grep / awk / sed | Basic UI log viewer | Heavy proprietary agent | Raw grep output |
-| **6. Resilient HTTP Probes** | `INV-PROBE-04` | Non-blocking thread + batch safe | curl loop (fails on 1st error) | Periodic polling check | Centralized external probe | curl CLI subprocess |
-| **7. Mail Safety Staging** | `INV-MAIL-05` | Readiness check without send | Direct mail command risk | Webmail interface | Email alert service | Blind mailx invocation |
-| **8. Process & CWD Isolation** | `INV-SEC-07` | `PYTHONSAFEPATH=1` defense | Shell inherits rogue CWD | Fixed daemon user | Sandboxed system service | Inherits caller environment |
-| **9. Cloud-Sync Conflict Defense** | `INV-SYNC-09` | Built-in gitignore & lock guards | None (git-only) | Database state only | Cloud-hosted dashboard | None |
-| **10. Security SLA & Governance** | `INV-SLA-10` | 48h/5d/30d best-effort targets via private reporting | Community / self-supported | Vendor commercial support | Enterprise commercial SLA | Unmaintained community |
+| Dimension | Invariant | ServerCommander MCP |
+|:---|:---:|---|
+| **1. AI-Native Tool Calling** | `INV-I18N-08` | Direct stdio / JSON-RPC schemas |
+| **2. Safe Staging & Dry-Run** | `INV-DRY-02` | Default `dry_run=True` + SHA-256 tree |
+| **3. Local-First & Zero-Egress** | `INV-LOCAL-01` | 100% Local / Zero telemetry |
+| **4. Privilege Requirements** | `INV-PRIV-06` | Unprivileged `RunAsInvoker` |
+| **5. Forensic Log Analysis** | `INV-LOG-03` | Regex token parsing + bot audit |
+| **6. Resilient HTTP Probes** | `INV-PROBE-04` | Non-blocking thread + batch safe |
+| **7. Mail Safety Staging** | `INV-MAIL-05` | Readiness check without send |
+| **8. Process & CWD Isolation** | `INV-SEC-07` | `PYTHONSAFEPATH=1` defense |
+| **9. Cloud-Sync Conflict Defense** | `INV-SYNC-09` | Built-in gitignore & lock guards |
+| **10. Security SLA & Governance** | `INV-SLA-10` | 48h/5d/30d best-effort targets via private reporting |
 
 ---
 
