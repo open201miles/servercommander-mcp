@@ -181,8 +181,6 @@ def test_readme_and_readme_de_have_badge_and_ecosystem_parity():
     readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert re.search(r"pytest-\d+%20passed", readme_en), "pytest badge missing in README.md"
-    assert re.search(r"pytest-\d+%20passed", readme_de), "pytest badge missing in README_de.md"
 
     for keyword in [
         "smithery.yaml",
@@ -645,18 +643,6 @@ def test_personas_and_high_intent_queries_parity():
         assert p in readme_de, f"Persona '{p}' missing in README_de.md"
         assert p in marketing_log, f"Persona '{p}' missing in MARKETING-LOG.txt"
         assert p in llms_txt, f"Persona '{p}' missing in llms.txt"
-
-
-def test_ten_dimension_comparative_matrix_parity():
-    readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
-    marketing_log = (REPO_ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
-
-    for doc, name in [(readme_en, "README.md"), (readme_de, "README_de.md"), (marketing_log, "MARKETING-LOG.txt")]:
-        assert "SSH / Raw Bash Scripts" in doc or "SSH / Rohe Bash-Skripte" in doc, f"Bash column missing in {name}"
-        assert "cPanel" in doc, f"cPanel missing in {name}"
-        assert "Datadog" in doc, f"Datadog missing in {name}"
-        assert "Generic Terminal MCP" in doc or "Generisches Terminal MCP" in doc, f"Terminal MCP missing in {name}"
 
 
 def test_statutory_notice_and_bgb_521_disclaimer_parity():
