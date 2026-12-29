@@ -34,7 +34,7 @@ Englische Standard-README: [README.md](README.md)
 1. [Übersicht & Management-Summary](#uebersicht--management-summary)
 2. [Visuelle Architektur & Systemtopologie](#architektur-visualisiert)
 3. [Betriebs-Lebenszyklus & Sequenzfluss](#end-to-end-operations-lebenszyklus)
-4. [Zielgruppen & Discoverability-Suchanfragen](#marketing--zielgruppen)
+4. [Zielgruppen](#marketing--zielgruppen)
 5. [Eigenschaften im Überblick](#vergleichsmatrix--alternativen)
 6. [Kernfähigkeiten & Sicherheitsinvarianten](#kernfähigkeiten--sicherheitsinvarianten)
 7. [Einstieg & Schnellüberblick](#einstieg)
@@ -218,7 +218,8 @@ sequenceDiagram
 ---
 
 <a id="marketing--zielgruppen"></a><a id="marketing--target-personas"></a><a id="zielgruppen--discoverability-suchanfragen"></a><a id="sec-04"></a>
-## 4. Zielgruppen & Discoverability-Suchanfragen
+<a id="4-zielgruppen--discoverability-suchanfragen"></a>
+## 4. Zielgruppen
 
 ServerCommander MCP schließt die kritische Lücke zwischen gefährlichen rohen Shell-Befehlen und unzugänglichen Web-Hosting-Panels. Der Server stattet KI-Agenten mit sicheren, strukturierten Diagnosewerkzeugen für die Serveradministration aus.
 
